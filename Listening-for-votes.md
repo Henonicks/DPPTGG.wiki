@@ -22,6 +22,8 @@ int main() {
             // if the request is not from top.gg or unsopported, this is executed
         }
     );
+    
+    listener.start(); // Start the underlying cluster so that the queued request actually gets made.
     return 0;
 }
 ```
